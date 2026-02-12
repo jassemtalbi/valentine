@@ -10,10 +10,10 @@ const noMessages = [
   'Surely not?! 🥹',
   'You\'re breaking my heart 💔',
   'I\'m gonna cry... 😢',
-  'Pweaseee 🥺👉👈',
-  'Don\'t do this to me 😩',
-  'PLEASE! 😭💕',
-  'I\'ll be sad forever 😞',
+  'Pweaseee Yaya 🥺👉👈',
+  'Don\'t do this to me Yaya 😩',
+  'PLEASE Yaya! 😭💕',
+  'I\'ll be sad forever without you Yaya 😞',
 ]
 
 const bearImages = [
@@ -59,13 +59,14 @@ function ValentineQuestion({ onAccept }) {
       </div>
 
       <h1 className="title">
+        <span className="title-name">Hey Yaya 💕</span>
         <span className="title-line">Will You Be</span>
         <span className="title-valentine">My Valentine?</span>
       </h1>
 
       <p className="subtitle">
         {noCount === 0
-          ? 'Every love story is beautiful, but ours is my favorite 💕'
+          ? 'Every love story is beautiful, but ours is my favorite, Yaya 💕'
           : noMessages[noCount]}
       </p>
 

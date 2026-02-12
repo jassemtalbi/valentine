@@ -21,7 +21,7 @@ function LoveLetter() {
           <div className="letter-content">
             <div className="letter-header">
               <span className="letter-rose">🌹</span>
-              <h2 className="letter-title">My Dearest Valentine</h2>
+              <h2 className="letter-title">My Dearest Yaya</h2>
               <span className="letter-rose">🌹</span>
             </div>
 
@@ -58,7 +58,7 @@ function LoveLetter() {
                 ))}
               </div>
               <p className="happy-valentine" style={{ animationDelay: '1.8s' }}>
-                Happy Valentine's Day! 🌹
+                Happy Valentine's Day, Yaya! 🌹
               </p>
             </div>
           </div>

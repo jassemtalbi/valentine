@@ -51,7 +51,7 @@ function Celebration() {
         <div className="celebration-text">
           <div className="big-heart-burst">💖</div>
           <h1 className="yay-text">Yaaay!</h1>
-          <p className="celebration-subtitle">She said YES! 🎉</p>
+          <p className="celebration-subtitle">Yaya said YES! 🎉</p>
           <div className="heart-explosion">
             {'💕💖💗💝💘❤️💓💞'.split('').filter(c => c.trim()).map((h, i) => (
               <span key={i} className="exploding-heart" style={{ '--i': i }}>
